@@ -1,0 +1,68 @@
+# ==========================================
+# Lock-Based Savings Account
+# Git Ignore Configuration
+# ==========================================
+
+# C/C++ build artifacts
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+*.pdb
+
+# Generated executables
+exp1
+exp2
+exp3
+exp1.exe
+exp2.exe
+exp3.exe
+
+# Runtime-generated experiment files
+throughput_results*.txt
+latency_results*.txt
+latencies*.txt
+*.tmp
+*.temp
+
+# IDE / editor
+.vscode/
+.idea/
+*.user
+*.suo
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary Office files
+~$*
+
+# Editor swap files
+*.swp
+*.swo
+*~
+
+# Python cache, if analysis scripts are added
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Build directories
+build/
+bin/
+obj/

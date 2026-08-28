@@ -1,0 +1,11 @@
+# Lock-Based Savings Account
+#
+# No third-party packages are required for the C++ implementation.
+#
+# Build requirements:
+# - C++11 or later
+# - C++ standard threading support
+# - pthread support on POSIX systems
+#
+# Example:
+# g++ -std=c++11 -O2 -pthread Src-E1.cpp -o exp1
